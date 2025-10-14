@@ -1,9 +1,17 @@
 :root
 {
-    --skin-color:#d40585;
-    --dsr-color:#bf4c9399;
+    --skin-color:#0c6d9d ;
+    --dsr-color:#1461ceb2;
     --dsr2-color:#680658;
 
 
  } 
-/* --skin-color:#ec1839;  */
+/* --skin-color:#ec1839; 
+
+{color for reffrence :->
+         --skin-color:#d40585;
+    --dsr-color:#bf4c9399;
+    --dsr2-color:#680658;}
+
+*/
+

@@ -106,7 +106,8 @@ document.addEventListener('DOMContentLoaded', function () {
     downloadBtn.addEventListener('click', function (event) {
       event.preventDefault();
 
-      const cvUrl = 'immage/Dibyasmruti_Routray_CV.pdf.pdf'; // ✅ Correct path
+    //  const cvUrl = 'immage/Dibyasmruti_Routray_CV.pdf.pdf'; // ✅ Correct path
+      const cvUrl = 'immage/Dibyasmruti Routray - Resume (Digital Specialist Engineer).pdf';
       const link = document.createElement('a');
       link.href = cvUrl;
       link.download = 'Dibyasmruti_Routray_CV.pdf';
